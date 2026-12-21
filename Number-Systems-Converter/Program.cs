@@ -20,7 +20,7 @@ class Program
         {
             Console.WriteLine("invalid  source base, please try again.");
         }
-         if ( baseto != 2 && baseto != 8 && baseto != 10 && baseto != 16)
+        else if ( baseto != 2 && baseto != 8 && baseto != 10 && baseto != 16)
         {
             Console.WriteLine("invalid  target base, please try again.");
         }
@@ -58,6 +58,30 @@ class Program
 
             else
             {
+                // convert to decimal
+                int decimal_number =0;
+
+                for(int i =0; i < num.Length; i++)
+                {
+                    char c = char.ToUpper(num[i]);
+                    int value;
+
+                    if(c >= '0' && c <= '9')
+                    {
+                        value = c - '0';
+                    }
+                    else 
+                    {
+                        value = c - 'A' + 10; 
+                        /* in hexadecimal the letter A = 10 in decimal, so i set the value = the c (first letter of the base 16 that the user entered)
+                        - the number of A in ASCII ( 65 ) the + 10 to start counting from 10, 11, 12 , .......*/
+                    }
+
+                    decimal_number = decimal_number * basefrom + value;
+
+                }
+
+                Console.WriteLine("the number in decimal = "+decimal_number);
                 
             }
         }
