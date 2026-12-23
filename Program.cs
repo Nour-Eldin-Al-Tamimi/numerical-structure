@@ -37,7 +37,7 @@ class Program
             // class calculator
             else if(menu_choice == 2)
                 {
-                    
+                    calculator.Run();
                 }
 
             // calss sequances
