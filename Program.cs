@@ -63,9 +63,9 @@ class Program
 
 
 
-        Console.WriteLine("continue? 'Y' , or 'N' to stop");
+        Console.WriteLine("Exit? 'Y' , or 'N' to stop");
         program_loop = char.ToUpper(char.Parse(Console.ReadLine()));
-        }while(program_loop == 'Y');
+        }while(program_loop == 'N');
 
         // ending screen
             Console.WriteLine("");
